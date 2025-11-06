@@ -1,0 +1,88 @@
+.nav-pills li a:hover {
+    background-color: blueviolet;
+}
+
+body {
+    background: linear-gradient(135deg, #D4F6FF, #608BC1);
+}
+
+.container {
+    background-color: white;
+    padding: 35px; 
+    border-radius: 15px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    /* animasyon eklenecek */
+    animation: acilma 2s ease;
+}
+
+.container-title {
+    font-size: 45px;
+    color: #182b42;
+
+}
+
+.bi-emoji-frown {
+    font-size: 50px;
+    color: #182b42;
+}
+
+@keyframes acilma {
+    0% {
+        opacity: 0;
+
+    }
+
+    100% {
+        opacity: 100%;
+    }
+}
+
+.dots {
+    color: #182b42;
+    font-weight: bold;
+    font-size: 55px;
+}
+
+.dots span:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.dots span:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+.dots span {
+    animation: noktalar 2s infinite step-start;
+}
+
+@keyframes noktalar {
+
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* hover transform */
+
+a:hover {
+    transition: scale(50px);
+    /* width: (boyut); */
+    /* height: (boyut); */
+}
+
+.arkaplan {
+    width: fit-content;
+    height: fit-content;
+}
+
+ul {
+    font-size: 30px;
+}
